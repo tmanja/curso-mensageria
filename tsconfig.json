@@ -19,6 +19,7 @@
     /* If NOT transpiling with TypeScript: */
     "module": "preserve",
     "noEmit": true,
+    "types": ["node"],
 
     /* If your code doesn't run in the DOM: */
     "lib": ["esnext"]
